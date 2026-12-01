@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Harvest — arcade</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh; font-family: Verdana, Geneva, sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; width: min(96vw, 960px); height: auto;
+    background: #070818; border: 2px solid #2b3a67; border-radius: 8px;
+    box-shadow: 0 0 60px rgba(80, 120, 255, .25); cursor: crosshair;
+  }
+  #hint { color: #8fa3d9; font-size: 12px; margin-top: 10px; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint">MOUSE OR ARROWS / WASD TO FLY &nbsp;&middot;&nbsp; P PAUSE &nbsp;&middot;&nbsp; M MUTE &nbsp;&middot;&nbsp; R RESTART</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
